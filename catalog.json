@@ -1,0 +1,349 @@
+[
+  {
+    "name": "bpftrace-study",
+    "title": "bpftrace 관측 노트",
+    "description": "리눅스 추적과 지연 분석",
+    "pages": [
+      {
+        "path": "first-run.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/first-run.html",
+        "title": "첫 번째 관측 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "how-it-works.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/how-it-works.html",
+        "title": "내부 동작 원리 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "index.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/index.html",
+        "title": "bpftrace 시작하기 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "language.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/language.html",
+        "title": "문법 읽고 쓰기 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "latency.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/latency.html",
+        "title": "지연 시간 분석 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "maps.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/maps.html",
+        "title": "맵과 데이터 집계 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "operations.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/operations.html",
+        "title": "운영과 문제 해결 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "probes.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/probes.html",
+        "title": "프로브 선택하기 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "recipes.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/recipes.html",
+        "title": "문제별 실전 레시피 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "reference.html",
+        "url": "https://kz-webhost.github.io/bpftrace-study/reference.html",
+        "title": "용어와 빠른 참고 · bpftrace 관측 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      }
+    ]
+  },
+  {
+    "name": "camera-study",
+    "title": "카메라 드라이버 학습",
+    "description": "Exynos · V4L2 · C-PHY와 D-PHY",
+    "pages": [
+      {
+        "path": "group/index.html",
+        "url": "https://kz-webhost.github.io/camera-study/group/index.html",
+        "title": "Pablo 그룹 동작 흐름",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "index.html",
+        "url": "https://kz-webhost.github.io/camera-study/index.html",
+        "title": "카메라 드라이버 스터디",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "phy-basics/index.html",
+        "url": "https://kz-webhost.github.io/camera-study/phy-basics/index.html",
+        "title": "선을 읽는 법 — C-PHY & D-PHY 첫 수업",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "qbuf/basics.html",
+        "url": "https://kz-webhost.github.io/camera-study/qbuf/basics.html",
+        "title": "처음 읽는 QBUF",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "qbuf/index.html",
+        "url": "https://kz-webhost.github.io/camera-study/qbuf/index.html",
+        "title": "QBUF 버퍼 여정",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      }
+    ]
+  },
+  {
+    "name": "perfetto-analysis-guide",
+    "title": "Perfetto 분석 가이드",
+    "description": "느린 프레임을 분석하는 관측 항목",
+    "pages": [
+      {
+        "path": "index.html",
+        "url": "https://kz-webhost.github.io/perfetto-analysis-guide/index.html",
+        "title": "Perfetto 분석 항목",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      }
+    ]
+  },
+  {
+    "name": "alchemy-ledger",
+    "title": "연금장부",
+    "description": "공개 경매 시세 그래프",
+    "pages": [
+      {
+        "path": "index.html",
+        "url": "https://kz-webhost.github.io/alchemy-ledger/index.html",
+        "title": "연금장부 — 시세 그래프",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow,noarchive,nosnippet,noimageindex"
+          ]
+        ],
+        "noindex": true
+      }
+    ]
+  },
+  {
+    "name": "babymoon",
+    "title": "여행과 쇼핑 노트",
+    "description": "교토 여행·장소·쇼핑 자료",
+    "pages": [
+      {
+        "path": "index.html",
+        "url": "https://kz-webhost.github.io/babymoon/index.html",
+        "title": "태교여행 준비",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "쇼핑/옷/kyoto-fashion-map.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%87%BC%ED%95%91/%EC%98%B7/kyoto-fashion-map.html",
+        "title": "교토 옷가게 지도",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "쇼핑/육아/kyoto-baby-shopping.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%87%BC%ED%95%91/%EC%9C%A1%EC%95%84/kyoto-baby-shopping.html",
+        "title": "교토 육아용품 쇼핑",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "여행/index.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%97%AC%ED%96%89/index.html",
+        "title": "관심 있는 다섯 곳 · 우리의 태교여행 노트",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex,nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "여행/교토/kyoto-hotel-candidates.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%97%AC%ED%96%89/%EA%B5%90%ED%86%A0/kyoto-hotel-candidates.html",
+        "title": "교토 호텔 지도",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "여행/교토/kyoto-hotel-map.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%97%AC%ED%96%89/%EA%B5%90%ED%86%A0/kyoto-hotel-map.html",
+        "title": "교토 여행 지도",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      },
+      {
+        "path": "여행/교토/kyoto-saved-places.html",
+        "url": "https://kz-webhost.github.io/babymoon/%EC%97%AC%ED%96%89/%EA%B5%90%ED%86%A0/kyoto-saved-places.html",
+        "title": "교토, 저장한 곳들 | 104곳 모아보기",
+        "status": 200,
+        "robots": [
+          [
+            "robots",
+            "noindex, nofollow"
+          ]
+        ],
+        "noindex": true
+      }
+    ]
+  }
+]

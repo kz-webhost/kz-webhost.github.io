@@ -1,0 +1,20 @@
+# HTML must remain crawlable so search engines can read each page's noindex tag.
+# A Disallow-only policy does not reliably remove URLs from search results.
+User-agent: *
+Allow: /
+Disallow: /*.json$
+Disallow: /*.csv$
+Disallow: /*.tsv$
+Disallow: /*.pdf$
+Disallow: /*.png$
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.webp$
+Disallow: /*.gif$
+Disallow: /*.svg$
+Disallow: /*.mp4$
+Disallow: /*.bt$
+Disallow: /*.c$
+Disallow: /*.woff$
+Disallow: /*.woff2$
+Disallow: /*.pbf$
