@@ -18,5 +18,9 @@
   {
     "name": "perfetto-analysis-guide",
     "url": "/perfetto-analysis-guide/"
+  },
+  {
+    "name": "simpleperf-study",
+    "url": "/simpleperf-study/"
   }
 ]
