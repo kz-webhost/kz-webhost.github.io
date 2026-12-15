@@ -20,6 +20,10 @@
     "url": "/perfetto-analysis-guide/"
   },
   {
+    "name": "performance-tools-talk",
+    "url": "/performance-tools-talk/"
+  },
+  {
     "name": "simpleperf-study",
     "url": "/simpleperf-study/"
   }
